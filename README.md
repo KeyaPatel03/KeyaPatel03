@@ -1,6 +1,7 @@
 # Keya Patel:
-# 🚀 **Software Engineer + AI Engineer** building scalable software systems, AI-powered applications, and backend infrastructure for real-world impact.<br><br>I enjoy building software that people can rely on-applications that are scalable, maintainable, and designed to create meaningful user impact. My goal is to combine strong engineering principles with modern AI to deliver products that solve real-world problems at scale.
+🚀 **Software Engineer + AI Engineer** building scalable software systems, AI-powered applications, and backend infrastructure for real-world impact.
 
+I enjoy building software that people can rely on—applications that are scalable, maintainable, and designed to create meaningful user impact. My goal is to combine strong engineering principles with modern AI to deliver products that solve real-world problems at scale.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/keyabpatel/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:keyapatel1203@gmail.com) 
